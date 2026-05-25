@@ -33,7 +33,8 @@ def get_opt(opt_path, device, **kwargs):
     skip = ('-------------- End ----------------',
             '------------ Options -------------',
             '\n')
-    print('Reading', opt_path)
+    opt_display = os.path.join(os.path.basename(os.path.dirname(opt_path)), os.path.basename(opt_path))
+    print('Reading', opt_display)
     with open(opt_path, 'r') as f:
         for line in f:
             if line.strip() not in skip:

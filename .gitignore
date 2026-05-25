@@ -2,3 +2,10 @@
 checkpoints
 editing
 generation
+glove/
+humanml3d_evaluator/
+humanml3d_models/
+kit_evaluator/
+kit_models/
+dataset/
+demo_output/
